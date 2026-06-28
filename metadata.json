@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Magda Queróz - Harmonização Facial",
+  "description": "Landing page premium e interativa com avaliação personalizada de harmonização facial com a Dra. Magda Queróz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
